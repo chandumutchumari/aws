@@ -49,7 +49,7 @@ var findRouteRules = /* @__PURE__ */ (() => {
 		route: "/api/**",
 		handler: proxy,
 		options: {
-			"to": "http://100.26.242.71/api/**",
+			"to": "https://pretty-lizard-mooing.ngrok-free.dev/api/**",
 			"_proxyStripBase": "/api"
 		}
 	}], $1 = [{

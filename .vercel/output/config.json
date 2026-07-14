@@ -14,7 +14,7 @@
     },
     {
       "src": "/api/(.*)",
-      "dest": "http://100.26.242.71/api/$1"
+      "dest": "https://pretty-lizard-mooing.ngrok-free.dev/api/$1"
     },
     {
       "handle": "filesystem"

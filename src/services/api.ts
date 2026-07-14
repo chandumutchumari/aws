@@ -1,7 +1,7 @@
 import axios from "axios";
 
 // Base URL for future REST APIs. Configure via VITE_API_BASE_URL.
-const baseURL = import.meta.env.VITE_API_BASE_URL ?? "http://100.26.242.71/api";
+const baseURL = import.meta.env.VITE_API_BASE_URL ?? "https://pretty-lizard-mooing.ngrok-free.dev/api";
 
 export const api = axios.create({
   baseURL,

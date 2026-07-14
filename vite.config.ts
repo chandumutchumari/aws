@@ -17,14 +17,14 @@ export default defineConfig({
     preset: "vercel",
     routeRules: {
       "/api/**": {
-        proxy: "http://100.26.242.71/api/**",
+        proxy: "https://pretty-lizard-mooing.ngrok-free.dev/api/**",
       },
     },
   },
   server: {
     proxy: {
       "/api": {
-        target: "http://100.26.242.71",
+        target: "https://pretty-lizard-mooing.ngrok-free.dev",
         changeOrigin: true,
         secure: false,
       },

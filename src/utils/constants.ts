@@ -1,4 +1,4 @@
-export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? "/api";
+export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? "https://pretty-lizard-mooing.ngrok-free.dev/api";
 export const APP_NAME = "Student Dashboard";
 export const TOKEN_STORAGE_KEY = "auth_token";
 

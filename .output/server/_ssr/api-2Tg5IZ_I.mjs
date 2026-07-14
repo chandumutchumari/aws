@@ -1,7 +1,7 @@
 import { t as axios } from "../_libs/axios+[...].mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/api-2Tg5IZ_I.js
 var api = axios.create({
-	baseURL: "http://100.26.242.71/api",
+	baseURL: "https://pretty-lizard-mooing.ngrok-free.dev/api",
 	withCredentials: true,
 	headers: { "Content-Type": "application/json" }
 });
